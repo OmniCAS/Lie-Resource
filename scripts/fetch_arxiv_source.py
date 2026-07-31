@@ -6,10 +6,14 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
 import sys
+import tempfile
+import time
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.error import URLError
 from urllib.parse import urlparse
 from urllib.request import Request, urlopen
 
@@ -67,6 +71,95 @@ def safe_download_paths(destination: Path, item: dict) -> tuple[Path, Path]:
     return target_dir, archive
 
 
+def download_arxiv_source(
+    item: dict,
+    destination: Path,
+    *,
+    force: bool = False,
+    timeout: int = 120,
+    attempts: int = 3,
+) -> tuple[Path, Path]:
+    """Download one configured arXiv source and return archive and metadata paths."""
+    if attempts < 1:
+        raise ValueError("download attempts must be at least one")
+    source_url = item.get("urls", {}).get("source")
+    if not isinstance(source_url, str):
+        raise ValueError(f"invalid source URL {source_url!r}")
+    parsed = urlparse(source_url)
+    if parsed.scheme != "https" or parsed.hostname not in {"arxiv.org", "export.arxiv.org"}:
+        raise ValueError(f"refusing non-arXiv source URL {source_url}")
+
+    target_dir, archive = safe_download_paths(destination, item)
+    target_dir.mkdir(parents=True, exist_ok=True)
+    if archive.exists() and not force:
+        raise FileExistsError(f"{archive} already exists; pass --force to replace it")
+
+    request = Request(source_url, headers={"User-Agent": "OmniCAS-Lie-Resource/0.2"})
+    digest = hashlib.sha256()
+    byte_count = 0
+    for attempt in range(1, attempts + 1):
+        temporary: Path | None = None
+        digest = hashlib.sha256()
+        byte_count = 0
+        try:
+            with tempfile.NamedTemporaryFile(
+                mode="wb",
+                prefix=f".{archive.name}.",
+                suffix=".part",
+                dir=target_dir,
+                delete=False,
+            ) as output:
+                temporary = Path(output.name)
+                with urlopen(request, timeout=timeout) as response:
+                    final_host = urlparse(response.geturl()).hostname
+                    if final_host not in {"arxiv.org", "export.arxiv.org"}:
+                        raise ValueError(f"refusing redirected source host {final_host!r}")
+                    while chunk := response.read(1024 * 1024):
+                        output.write(chunk)
+                        digest.update(chunk)
+                        byte_count += len(chunk)
+            os.replace(temporary, archive)
+            temporary = None
+            break
+        except (TimeoutError, URLError):
+            if attempt == attempts:
+                raise
+            time.sleep(2 ** (attempt - 1))
+        finally:
+            if temporary is not None:
+                temporary.unlink(missing_ok=True)
+
+    metadata = {
+        "resource_id": item["id"],
+        "title": item["title"],
+        "source_url": source_url,
+        "retrieved_at": datetime.now(timezone.utc).isoformat(),
+        "archive": archive.name,
+        "bytes": byte_count,
+        "sha256": digest.hexdigest(),
+        "archive_format": item["source"]["archive_format"],
+        "expected_entrypoint": item["source"]["entrypoint"],
+        "reuse": item["reuse"],
+    }
+    metadata_path = target_dir / "source-metadata.json"
+    metadata_content = json.dumps(metadata, indent=2, ensure_ascii=False) + "\n"
+    with tempfile.NamedTemporaryFile(
+        mode="w",
+        encoding="utf-8",
+        prefix=".source-metadata.",
+        suffix=".part",
+        dir=target_dir,
+        delete=False,
+    ) as output:
+        metadata_temporary = Path(output.name)
+        output.write(metadata_content)
+    try:
+        os.replace(metadata_temporary, metadata_path)
+    finally:
+        metadata_temporary.unlink(missing_ok=True)
+    return archive, metadata_path
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--list", action="store_true", help="list downloadable arXiv sources")
@@ -93,54 +186,11 @@ def main() -> int:
         print(f"ERROR: {args.id!r} is not a configured arXiv source", file=sys.stderr)
         return 2
 
-    source_url = item["urls"]["source"]
-    if not isinstance(source_url, str):
-        print(f"ERROR: invalid source URL {source_url!r}", file=sys.stderr)
-        return 2
-    parsed = urlparse(source_url)
-    if parsed.scheme != "https" or parsed.hostname not in {"arxiv.org", "export.arxiv.org"}:
-        print(f"ERROR: refusing non-arXiv source URL {source_url}", file=sys.stderr)
-        return 2
-
     try:
-        target_dir, archive = safe_download_paths(args.dest, item)
-    except ValueError as error:
+        archive, _ = download_arxiv_source(item, args.dest, force=args.force)
+    except (FileExistsError, OSError, ValueError) as error:
         print(f"ERROR: {error}", file=sys.stderr)
         return 2
-    target_dir.mkdir(parents=True, exist_ok=True)
-    if archive.exists() and not args.force:
-        print(f"ERROR: {archive} already exists; pass --force to replace it", file=sys.stderr)
-        return 2
-
-    temporary = archive.with_suffix(archive.suffix + ".part")
-    request = Request(source_url, headers={"User-Agent": "OmniCAS-Lie-Resource/0.1"})
-    digest = hashlib.sha256()
-    byte_count = 0
-    try:
-        with urlopen(request, timeout=120) as response, temporary.open("wb") as output:
-            while chunk := response.read(1024 * 1024):
-                output.write(chunk)
-                digest.update(chunk)
-                byte_count += len(chunk)
-        temporary.replace(archive)
-    finally:
-        temporary.unlink(missing_ok=True)
-
-    metadata = {
-        "resource_id": item["id"],
-        "title": item["title"],
-        "source_url": source_url,
-        "retrieved_at": datetime.now(timezone.utc).isoformat(),
-        "archive": archive.name,
-        "bytes": byte_count,
-        "sha256": digest.hexdigest(),
-        "archive_format": item["source"]["archive_format"],
-        "expected_entrypoint": item["source"]["entrypoint"],
-        "reuse": item["reuse"],
-    }
-    (target_dir / "source-metadata.json").write_text(
-        json.dumps(metadata, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
-    )
     print(f"Downloaded {archive}")
     print(f"Expected entry point after inspection/extraction: {item['source']['entrypoint']}")
     print("The downloads directory is git-ignored; review the source license before reuse.")

@@ -26,5 +26,9 @@ jobs:
         run: python -m unittest discover -s tests
       - name: Validate resource data
         run: python scripts/validate_data.py
+      - name: Rebuild canonical textbook corpus
+        run: |
+          python scripts/build_main_book.py
+          python scripts/main_book.py verify
       - name: Build documentation
         run: mkdocs build --strict

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this resource collection, please cite the repository."
+message: "If you use this reproducible textbook corpus, please cite the repository."
 title: "Lie Resource"
 type: dataset
 authors:
@@ -7,10 +7,12 @@ authors:
 repository-code: "https://github.com/OmniCAS/Lie-Resource"
 url: "https://github.com/OmniCAS/Lie-Resource"
 license: MIT
-version: 0.1.0
+version: 0.2.0
 date-released: 2026-07-31
 keywords:
   - Lie algebras
   - representation theory
   - root systems
+  - textbook corpus
+  - TeX
   - graduate mathematics

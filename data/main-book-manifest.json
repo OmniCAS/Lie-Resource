@@ -1,0 +1,1181 @@
+{
+  "schema_version": 1,
+  "corpus_id": "geck-lie-mainline-v3",
+  "canonical_resource_id": "geck-lie-algebras-chevalley-groups",
+  "source": {
+    "arxiv_id": "2404.11472",
+    "version": "v3",
+    "archive_sha256": "5358c0ae06e1957b13a77eb70196028fb174c92ce5bbd4645c3937770abf8cca",
+    "entrypoint": "kliech25.tex",
+    "entrypoint_bytes": 949527,
+    "entrypoint_characters": 949525,
+    "entrypoint_lines": 18531,
+    "entrypoint_sha256": "3090887c4c6ea3f707b2ee44830ab37fffe748847226ecf0649958d3aaf8d855",
+    "package_files": [
+      {
+        "path": "00README.json",
+        "bytes": 217,
+        "sha256": "2a49ce60b66b9de8c8cb4662bb6d2f140dfc81cd1534d74df3f6398fa6044370"
+      },
+      {
+        "path": "E8plane-eps-converted-to.pdf",
+        "bytes": 47593,
+        "sha256": "5f43fccfd3899d0990b649fda401ff9ac6a40c41709fcfdf1493d77a0f77d419"
+      },
+      {
+        "path": "kliech25.tex",
+        "bytes": 949527,
+        "sha256": "3090887c4c6ea3f707b2ee44830ab37fffe748847226ecf0649958d3aaf8d855"
+      },
+      {
+        "path": "stml-l.cls",
+        "bytes": 12526,
+        "sha256": "3875bd2b22ae5b28d0e4eefb9d7aa107f93452ff352e3473d514914fe994f52e"
+      }
+    ]
+  },
+  "verification": {
+    "coverage_complete": true,
+    "unit_bytes": 949527,
+    "reconstructed_sha256": "3090887c4c6ea3f707b2ee44830ab37fffe748847226ecf0649958d3aaf8d855",
+    "matches_entrypoint": true
+  },
+  "statistics": {
+    "unit_count": 43,
+    "main_chapter_count": 4,
+    "appendix_chapter_count": 1,
+    "numbered_section_count": 29,
+    "chapter_notes_count": 4,
+    "units_by_kind": {
+      "preamble": 1,
+      "preface": 1,
+      "chapter": 4,
+      "section": 29,
+      "chapter-notes": 4,
+      "appendix-marker": 1,
+      "appendix-chapter": 1,
+      "bibliography": 1,
+      "index": 1
+    }
+  },
+  "units": [
+    {
+      "id": "geck-v3.frontmatter.preamble",
+      "order": 1,
+      "kind": "preamble",
+      "chapter": null,
+      "section": null,
+      "title_tex": "Preamble",
+      "title_text": "Preamble",
+      "label": null,
+      "source_lines": [
+        1,
+        298
+      ],
+      "source_chars": [
+        0,
+        10264
+      ],
+      "source_bytes": [
+        0,
+        10264
+      ],
+      "bytes": 10264,
+      "sha256": "5178818468de6382d81ed12e0b90bd090c6bf89955acd4f0f16959fffe4d42b1",
+      "tex_path": "units/tex/001-frontmatter-preamble.tex",
+      "text_path": "units/text/001-frontmatter-preamble.txt"
+    },
+    {
+      "id": "geck-v3.frontmatter.preface",
+      "order": 2,
+      "kind": "preface",
+      "chapter": null,
+      "section": null,
+      "title_tex": "Preface",
+      "title_text": "Preface",
+      "label": "sec0",
+      "source_lines": [
+        299,
+        578
+      ],
+      "source_chars": [
+        10264,
+        27994
+      ],
+      "source_bytes": [
+        10264,
+        27994
+      ],
+      "bytes": 17730,
+      "sha256": "51c064d3c5cf7f4906b492854be8b0bbe40c8949dd9d1157772e4c066c2dc155",
+      "tex_path": "units/tex/002-frontmatter-preface.tex",
+      "text_path": "units/text/002-frontmatter-preface.txt"
+    },
+    {
+      "id": "geck-v3.chapter.1.intro",
+      "order": 3,
+      "kind": "chapter",
+      "chapter": 1,
+      "section": null,
+      "title_tex": "Introducing Lie algebras",
+      "title_text": "Introducing Lie algebras",
+      "label": "chap0",
+      "source_lines": [
+        579,
+        596
+      ],
+      "source_chars": [
+        27994,
+        28992
+      ],
+      "source_bytes": [
+        27994,
+        28992
+      ],
+      "bytes": 998,
+      "sha256": "cf3e5f43a201b45d636e41d55ea4d5367ade048c7b6493fcd6d57fba413b0a7d",
+      "tex_path": "units/tex/003-chapter-1-intro.tex",
+      "text_path": "units/text/003-chapter-1-intro.txt"
+    },
+    {
+      "id": "geck-v3.chapter.1.section.1",
+      "order": 4,
+      "kind": "section",
+      "chapter": 1,
+      "section": 1,
+      "title_tex": "Non-associative algebras",
+      "title_text": "Non-associative algebras",
+      "label": "sec01",
+      "source_lines": [
+        597,
+        925
+      ],
+      "source_chars": [
+        28992,
+        46453
+      ],
+      "source_bytes": [
+        28992,
+        46453
+      ],
+      "bytes": 17461,
+      "sha256": "14066c4dcb7cc5d7c7c2093e0ced04c77533f18b59b06d44ea12bed3088e2ba5",
+      "tex_path": "units/tex/004-chapter-1-section-1.tex",
+      "text_path": "units/text/004-chapter-1-section-1.txt"
+    },
+    {
+      "id": "geck-v3.chapter.1.section.2",
+      "order": 5,
+      "kind": "section",
+      "chapter": 1,
+      "section": 2,
+      "title_tex": "Matrix Lie algebras and derivations",
+      "title_text": "Matrix Lie algebras and derivations",
+      "label": "sec02",
+      "source_lines": [
+        926,
+        1351
+      ],
+      "source_chars": [
+        46453,
+        68600
+      ],
+      "source_bytes": [
+        46453,
+        68600
+      ],
+      "bytes": 22147,
+      "sha256": "07479a196c1995dd860a0427b41e80785440f0095a42ef55ea2c353d678dbdb1",
+      "tex_path": "units/tex/005-chapter-1-section-2.tex",
+      "text_path": "units/text/005-chapter-1-section-2.txt"
+    },
+    {
+      "id": "geck-v3.chapter.1.section.3",
+      "order": 6,
+      "kind": "section",
+      "chapter": 1,
+      "section": 3,
+      "title_tex": "Solvable and semisimple Lie algebras",
+      "title_text": "Solvable and semisimple Lie algebras",
+      "label": "sec03",
+      "source_lines": [
+        1352,
+        1702
+      ],
+      "source_chars": [
+        68600,
+        86323
+      ],
+      "source_bytes": [
+        68600,
+        86323
+      ],
+      "bytes": 17723,
+      "sha256": "afb90f32b094ee136ef52d93d0f74d29407000dbb619e1bb39381ec59e5d195c",
+      "tex_path": "units/tex/006-chapter-1-section-3.tex",
+      "text_path": "units/text/006-chapter-1-section-3.txt"
+    },
+    {
+      "id": "geck-v3.chapter.1.section.4",
+      "order": 7,
+      "kind": "section",
+      "chapter": 1,
+      "section": 4,
+      "title_tex": "Representations of Lie algebras",
+      "title_text": "Representations of Lie algebras",
+      "label": "sec04",
+      "source_lines": [
+        1703,
+        2131
+      ],
+      "source_chars": [
+        86323,
+        109190
+      ],
+      "source_bytes": [
+        86323,
+        109190
+      ],
+      "bytes": 22867,
+      "sha256": "9e7e21e82586a1bc90696e5524f744710e4eb9d0008df99570ded538d3520ddb",
+      "tex_path": "units/tex/007-chapter-1-section-4.tex",
+      "text_path": "units/text/007-chapter-1-section-4.txt"
+    },
+    {
+      "id": "geck-v3.chapter.1.section.5",
+      "order": 8,
+      "kind": "section",
+      "chapter": 1,
+      "section": 5,
+      "title_tex": "Lie's Theorem",
+      "title_text": "Lie's Theorem",
+      "label": "sec04a",
+      "source_lines": [
+        2132,
+        2561
+      ],
+      "source_chars": [
+        109190,
+        132500
+      ],
+      "source_bytes": [
+        109190,
+        132500
+      ],
+      "bytes": 23310,
+      "sha256": "4675abb33b01415f04727d30b879e06e572484491e6e707e69d126a42f553bc2",
+      "tex_path": "units/tex/008-chapter-1-section-5.tex",
+      "text_path": "units/text/008-chapter-1-section-5.txt"
+    },
+    {
+      "id": "geck-v3.chapter.1.section.6",
+      "order": 9,
+      "kind": "section",
+      "chapter": 1,
+      "section": 6,
+      "title_tex": "The classical Lie algebras",
+      "title_text": "The classical Lie algebras",
+      "label": "sec05",
+      "source_lines": [
+        2562,
+        2862
+      ],
+      "source_chars": [
+        132500,
+        148000
+      ],
+      "source_bytes": [
+        132500,
+        148000
+      ],
+      "bytes": 15500,
+      "sha256": "4d00b6f7ff06300461944713ef00953a8b4efddc1c6b83cef216357c98220965",
+      "tex_path": "units/tex/009-chapter-1-section-6.tex",
+      "text_path": "units/text/009-chapter-1-section-6.txt"
+    },
+    {
+      "id": "geck-v3.chapter.1.notes",
+      "order": 10,
+      "kind": "chapter-notes",
+      "chapter": 1,
+      "section": null,
+      "title_tex": "Notes on Chapter~\\ref{chap0}",
+      "title_text": "Notes on Chapter [chap0]",
+      "label": null,
+      "source_lines": [
+        2863,
+        2906
+      ],
+      "source_chars": [
+        148000,
+        150357
+      ],
+      "source_bytes": [
+        148000,
+        150357
+      ],
+      "bytes": 2357,
+      "sha256": "60f6f7eb0dad7ca2a7da6fea40307bf117d11e0b37acfa1f7751dda119efe814",
+      "tex_path": "units/tex/010-chapter-1-notes.tex",
+      "text_path": "units/text/010-chapter-1-notes.txt"
+    },
+    {
+      "id": "geck-v3.chapter.2.intro",
+      "order": 11,
+      "kind": "chapter",
+      "chapter": 2,
+      "section": null,
+      "title_tex": "Semisimple Lie algebras",
+      "title_text": "Semisimple Lie algebras",
+      "label": "chap2",
+      "source_lines": [
+        2907,
+        2960
+      ],
+      "source_chars": [
+        150357,
+        153428
+      ],
+      "source_bytes": [
+        150357,
+        153428
+      ],
+      "bytes": 3071,
+      "sha256": "d25413acda092f3c9c724a2adecf1bc0b3c8776d8423b04a9465c29be46baf91",
+      "tex_path": "units/tex/011-chapter-2-intro.tex",
+      "text_path": "units/text/011-chapter-2-intro.txt"
+    },
+    {
+      "id": "geck-v3.chapter.2.section.1",
+      "order": 12,
+      "kind": "section",
+      "chapter": 2,
+      "section": 1,
+      "title_tex": "Weights and weight spaces",
+      "title_text": "Weights and weight spaces",
+      "label": "sec1a1",
+      "source_lines": [
+        2961,
+        3402
+      ],
+      "source_chars": [
+        153428,
+        177566
+      ],
+      "source_bytes": [
+        153428,
+        177566
+      ],
+      "bytes": 24138,
+      "sha256": "884f5f82b881630d167b9fe237351d9d25386748d5c299708858175dfed3dff7",
+      "tex_path": "units/tex/012-chapter-2-section-1.tex",
+      "text_path": "units/text/012-chapter-2-section-1.txt"
+    },
+    {
+      "id": "geck-v3.chapter.2.section.2",
+      "order": 13,
+      "kind": "section",
+      "chapter": 2,
+      "section": 2,
+      "title_tex": "Lie algebras of Cartan--Killing type",
+      "title_text": "Lie algebras of Cartan-Killing type",
+      "label": "sec1a2",
+      "source_lines": [
+        3403,
+        3936
+      ],
+      "source_chars": [
+        177566,
+        207715
+      ],
+      "source_bytes": [
+        177566,
+        207715
+      ],
+      "bytes": 30149,
+      "sha256": "ed13743ea22379a768251ff35f520ee634515bb4d4d56eb0c3d9ef8f7ea9d437",
+      "tex_path": "units/tex/013-chapter-2-section-2.tex",
+      "text_path": "units/text/013-chapter-2-section-2.txt"
+    },
+    {
+      "id": "geck-v3.chapter.2.section.3",
+      "order": 14,
+      "kind": "section",
+      "chapter": 2,
+      "section": 3,
+      "title_tex": "The Weyl group",
+      "title_text": "The Weyl group",
+      "label": "sec1a3",
+      "source_lines": [
+        3937,
+        4435
+      ],
+      "source_chars": [
+        207715,
+        234982
+      ],
+      "source_bytes": [
+        207715,
+        234982
+      ],
+      "bytes": 27267,
+      "sha256": "215a0409482949e9695732ec66f4866f895eb70dc6e16548cb31428193b4c92a",
+      "tex_path": "units/tex/014-chapter-2-section-3.tex",
+      "text_path": "units/text/014-chapter-2-section-3.txt"
+    },
+    {
+      "id": "geck-v3.chapter.2.section.4",
+      "order": 15,
+      "kind": "section",
+      "chapter": 2,
+      "section": 4,
+      "title_tex": "Semisimplicity",
+      "title_text": "Semisimplicity",
+      "label": "sec1a4",
+      "source_lines": [
+        4436,
+        5052
+      ],
+      "source_chars": [
+        234982,
+        267498
+      ],
+      "source_bytes": [
+        234982,
+        267498
+      ],
+      "bytes": 32516,
+      "sha256": "80b46f97a9a27fc1f0b52a274f8d379fdd5edf47ca890dfe7b1457832d6ff540",
+      "tex_path": "units/tex/015-chapter-2-section-4.tex",
+      "text_path": "units/text/015-chapter-2-section-4.txt"
+    },
+    {
+      "id": "geck-v3.chapter.2.section.5",
+      "order": 16,
+      "kind": "section",
+      "chapter": 2,
+      "section": 5,
+      "title_tex": "Classical Lie algebras revisited",
+      "title_text": "Classical Lie algebras revisited",
+      "label": "sec1a5",
+      "source_lines": [
+        5053,
+        5518
+      ],
+      "source_chars": [
+        267498,
+        292464
+      ],
+      "source_bytes": [
+        267498,
+        292464
+      ],
+      "bytes": 24966,
+      "sha256": "bdd5d36ebd5d3ac756dee8ac56a191d3dbd43d9076c041c803ff40eea0bd71cb",
+      "tex_path": "units/tex/016-chapter-2-section-5.tex",
+      "text_path": "units/text/016-chapter-2-section-5.txt"
+    },
+    {
+      "id": "geck-v3.chapter.2.section.6",
+      "order": 17,
+      "kind": "section",
+      "chapter": 2,
+      "section": 6,
+      "title_tex": "The structure constants $N_{\\alpha,\\beta}$",
+      "title_text": "The structure constants $N_alpha,beta$",
+      "label": "sec1a6",
+      "source_lines": [
+        5519,
+        6106
+      ],
+      "source_chars": [
+        292464,
+        323583
+      ],
+      "source_bytes": [
+        292464,
+        323583
+      ],
+      "bytes": 31119,
+      "sha256": "d69ae45bcedd973984c596cfa4997d3a1cb504af0597f58af5eec1dbf11d199e",
+      "tex_path": "units/tex/017-chapter-2-section-6.tex",
+      "text_path": "units/text/017-chapter-2-section-6.txt"
+    },
+    {
+      "id": "geck-v3.chapter.2.section.7",
+      "order": 18,
+      "kind": "section",
+      "chapter": 2,
+      "section": 7,
+      "title_tex": "Lusztig's canonical basis",
+      "title_text": "Lusztig's canonical basis",
+      "label": "sec1a7",
+      "source_lines": [
+        6107,
+        6854
+      ],
+      "source_chars": [
+        323583,
+        364144
+      ],
+      "source_bytes": [
+        323583,
+        364144
+      ],
+      "bytes": 40561,
+      "sha256": "37df15907ff17564a31e31a00b318579ed94bca0bffa119ba44fc66e832ec9ba",
+      "tex_path": "units/tex/018-chapter-2-section-7.tex",
+      "text_path": "units/text/018-chapter-2-section-7.txt"
+    },
+    {
+      "id": "geck-v3.chapter.2.notes",
+      "order": 19,
+      "kind": "chapter-notes",
+      "chapter": 2,
+      "section": null,
+      "title_tex": "Notes on Chapter~\\ref{chap2}",
+      "title_text": "Notes on Chapter [chap2]",
+      "label": null,
+      "source_lines": [
+        6855,
+        6930
+      ],
+      "source_chars": [
+        364144,
+        368505
+      ],
+      "source_bytes": [
+        364144,
+        368505
+      ],
+      "bytes": 4361,
+      "sha256": "fad01237888ec4e7e5af8d68f2d5b6c40acc9cdd9f23f8479ed532df9c13a12f",
+      "tex_path": "units/tex/019-chapter-2-notes.tex",
+      "text_path": "units/text/019-chapter-2-notes.txt"
+    },
+    {
+      "id": "geck-v3.chapter.3.intro",
+      "order": 20,
+      "kind": "chapter",
+      "chapter": 3,
+      "section": null,
+      "title_tex": "Generalised Cartan matrices",
+      "title_text": "Generalised Cartan matrices",
+      "label": "chap3",
+      "source_lines": [
+        6931,
+        6973
+      ],
+      "source_chars": [
+        368505,
+        370792
+      ],
+      "source_bytes": [
+        368505,
+        370792
+      ],
+      "bytes": 2287,
+      "sha256": "8e83e90038bc8fd63b4ec85ad4c28b5bde38f23d92c49492424e052f6916b958",
+      "tex_path": "units/tex/020-chapter-3-intro.tex",
+      "text_path": "units/text/020-chapter-3-intro.txt"
+    },
+    {
+      "id": "geck-v3.chapter.3.section.1",
+      "order": 21,
+      "kind": "section",
+      "chapter": 3,
+      "section": 1,
+      "title_tex": "Classification",
+      "title_text": "Classification",
+      "label": "sec3a1",
+      "source_lines": [
+        6974,
+        7909
+      ],
+      "source_chars": [
+        370792,
+        405614
+      ],
+      "source_bytes": [
+        370792,
+        405614
+      ],
+      "bytes": 34822,
+      "sha256": "b19ce69f726aa656f4cabd604c6454420ca6b5473cc108b92a7bac3e4d593552",
+      "tex_path": "units/tex/021-chapter-3-section-1.tex",
+      "text_path": "units/text/021-chapter-3-section-1.txt"
+    },
+    {
+      "id": "geck-v3.chapter.3.section.2",
+      "order": 22,
+      "kind": "section",
+      "chapter": 3,
+      "section": 2,
+      "title_tex": "Finite root systems",
+      "title_text": "Finite root systems",
+      "label": "sec3a2",
+      "source_lines": [
+        7910,
+        8682
+      ],
+      "source_chars": [
+        405614,
+        446732
+      ],
+      "source_bytes": [
+        405614,
+        446732
+      ],
+      "bytes": 41118,
+      "sha256": "5b5e8bdaea508b03fb8e7346930a3c50f956aa7069fc54017fe98deb494fa189",
+      "tex_path": "units/tex/022-chapter-3-section-2.tex",
+      "text_path": "units/text/022-chapter-3-section-2.txt"
+    },
+    {
+      "id": "geck-v3.chapter.3.section.3",
+      "order": 23,
+      "kind": "section",
+      "chapter": 3,
+      "section": 3,
+      "title_tex": "A glimpse of Kac--Moody theory",
+      "title_text": "A glimpse of Kac-Moody theory",
+      "label": "sec3a3",
+      "source_lines": [
+        8683,
+        9210
+      ],
+      "source_chars": [
+        446732,
+        475510
+      ],
+      "source_bytes": [
+        446732,
+        475510
+      ],
+      "bytes": 28778,
+      "sha256": "f9f15d4144445ccf338145445797683226eaf2cf3c1deb6af72cbaef9d065385",
+      "tex_path": "units/tex/023-chapter-3-section-3.tex",
+      "text_path": "units/text/023-chapter-3-section-3.txt"
+    },
+    {
+      "id": "geck-v3.chapter.3.section.4",
+      "order": 24,
+      "kind": "section",
+      "chapter": 3,
+      "section": 4,
+      "title_tex": "Using computers: {\\sf CHEVIE} and {\\sf ChevLie}",
+      "title_text": "Using computers: CHEVIE and ChevLie",
+      "label": "sec3comp",
+      "source_lines": [
+        9211,
+        9983
+      ],
+      "source_chars": [
+        475510,
+        511288
+      ],
+      "source_bytes": [
+        475510,
+        511288
+      ],
+      "bytes": 35778,
+      "sha256": "daf726251c858c15708b89f917c4e89861b1f00e3e1621a5b76e2337d3a81b70",
+      "tex_path": "units/tex/024-chapter-3-section-4.tex",
+      "text_path": "units/text/024-chapter-3-section-4.txt"
+    },
+    {
+      "id": "geck-v3.chapter.3.section.5",
+      "order": 25,
+      "kind": "section",
+      "chapter": 3,
+      "section": 5,
+      "title_tex": "Introducing Chevalley groups",
+      "title_text": "Introducing Chevalley groups",
+      "label": "sec3a7",
+      "source_lines": [
+        9984,
+        10566
+      ],
+      "source_chars": [
+        511288,
+        542871
+      ],
+      "source_bytes": [
+        511288,
+        542871
+      ],
+      "bytes": 31583,
+      "sha256": "420f4411ef4cc2b8c8ba4e12541b19848b531a2c5b24da1e0c8c1131648d2639",
+      "tex_path": "units/tex/025-chapter-3-section-5.tex",
+      "text_path": "units/text/025-chapter-3-section-5.txt"
+    },
+    {
+      "id": "geck-v3.chapter.3.section.6",
+      "order": 26,
+      "kind": "section",
+      "chapter": 3,
+      "section": 6,
+      "title_tex": "A first example: Groups of type $A_{n-1}$",
+      "title_text": "A first example: Groups of type $A_n-1$",
+      "label": "sec3fin",
+      "source_lines": [
+        10567,
+        11014
+      ],
+      "source_chars": [
+        542871,
+        566663
+      ],
+      "source_bytes": [
+        542871,
+        566663
+      ],
+      "bytes": 23792,
+      "sha256": "110aaa3d69ccc552ed7a51b7e61c0b945e3eda996fcb80f328d8e12841fb4c90",
+      "tex_path": "units/tex/026-chapter-3-section-6.tex",
+      "text_path": "units/text/026-chapter-3-section-6.txt"
+    },
+    {
+      "id": "geck-v3.chapter.3.section.7",
+      "order": 27,
+      "kind": "section",
+      "chapter": 3,
+      "section": 7,
+      "title_tex": "The elements $\\bar{n}_i(\\xi)$ and $\\bar{h}_i(\\xi)$",
+      "title_text": "The elements $n_i(xi)$ and $h_i(xi)$",
+      "label": "secweylG",
+      "source_lines": [
+        11015,
+        11603
+      ],
+      "source_chars": [
+        566663,
+        597557
+      ],
+      "source_bytes": [
+        566663,
+        597557
+      ],
+      "bytes": 30894,
+      "sha256": "09fcb3b76b039f1109c9ebbceb5a396a8d5761a4f92d3ae3bdb71835ebb3cf2c",
+      "tex_path": "units/tex/027-chapter-3-section-7.tex",
+      "text_path": "units/text/027-chapter-3-section-7.txt"
+    },
+    {
+      "id": "geck-v3.chapter.3.notes",
+      "order": 28,
+      "kind": "chapter-notes",
+      "chapter": 3,
+      "section": null,
+      "title_tex": "Notes on Chapter~\\ref{chap3}",
+      "title_text": "Notes on Chapter [chap3]",
+      "label": null,
+      "source_lines": [
+        11604,
+        11779
+      ],
+      "source_chars": [
+        597557,
+        607031
+      ],
+      "source_bytes": [
+        597557,
+        607031
+      ],
+      "bytes": 9474,
+      "sha256": "4250e3b4dd8895b2e74a7f15661c40c8ed75d922d6a2032db26ce3cfbed67663",
+      "tex_path": "units/tex/028-chapter-3-notes.tex",
+      "text_path": "units/text/028-chapter-3-notes.txt"
+    },
+    {
+      "id": "geck-v3.chapter.4.intro",
+      "order": 29,
+      "kind": "chapter",
+      "chapter": 4,
+      "section": null,
+      "title_tex": "General construction of Chevalley groups",
+      "title_text": "General construction of Chevalley groups",
+      "label": "chap4",
+      "source_lines": [
+        11780,
+        11847
+      ],
+      "source_chars": [
+        607031,
+        611343
+      ],
+      "source_bytes": [
+        607031,
+        611343
+      ],
+      "bytes": 4312,
+      "sha256": "9f080bfd33981651d702a16a687b38311913fc625d588a66652a350cfce00d32",
+      "tex_path": "units/tex/029-chapter-4-intro.tex",
+      "text_path": "units/text/029-chapter-4-intro.txt"
+    },
+    {
+      "id": "geck-v3.chapter.4.section.1",
+      "order": 30,
+      "kind": "section",
+      "chapter": 4,
+      "section": 1,
+      "title_tex": "The weight lattice of a representation",
+      "title_text": "The weight lattice of a representation",
+      "label": "sechighw",
+      "source_lines": [
+        11848,
+        12523
+      ],
+      "source_chars": [
+        611343,
+        647989
+      ],
+      "source_bytes": [
+        611343,
+        647989
+      ],
+      "bytes": 36646,
+      "sha256": "33f7ac5ac513df351252b04fc9cfc56605b513d951a6c5cd997c2cb73bde2441",
+      "tex_path": "units/tex/030-chapter-4-section-1.tex",
+      "text_path": "units/text/030-chapter-4-section-1.txt"
+    },
+    {
+      "id": "geck-v3.chapter.4.section.2",
+      "order": 31,
+      "kind": "section",
+      "chapter": 4,
+      "section": 2,
+      "title_tex": "Minuscule weights",
+      "title_text": "Minuscule weights",
+      "label": "sec5a1",
+      "source_lines": [
+        12524,
+        13276
+      ],
+      "source_chars": [
+        647989,
+        684822
+      ],
+      "source_bytes": [
+        647989,
+        684822
+      ],
+      "bytes": 36833,
+      "sha256": "d23d7aedf30924d2fc72a7e736dfbfab14487fe9a40c9a92ea44ac1da00a9f10",
+      "tex_path": "units/tex/031-chapter-4-section-2.tex",
+      "text_path": "units/text/031-chapter-4-section-2.txt"
+    },
+    {
+      "id": "geck-v3.chapter.4.section.3",
+      "order": 32,
+      "kind": "section",
+      "chapter": 4,
+      "section": 3,
+      "title_tex": "Highest weight modules",
+      "title_text": "Highest weight modules",
+      "label": "sechwm",
+      "source_lines": [
+        13277,
+        14117
+      ],
+      "source_chars": [
+        684822,
+        731291
+      ],
+      "source_bytes": [
+        684822,
+        731291
+      ],
+      "bytes": 46469,
+      "sha256": "b10e3245f6509d8eb0e2c11d68be808a3622a83a2e8c1ac5f97ed6018e4cc29c",
+      "tex_path": "units/tex/032-chapter-4-section-3.tex",
+      "text_path": "units/text/032-chapter-4-section-3.txt"
+    },
+    {
+      "id": "geck-v3.chapter.4.section.4",
+      "order": 33,
+      "kind": "section",
+      "chapter": 4,
+      "section": 4,
+      "title_tex": "Admissible lattices in $\\cL$-modules",
+      "title_text": "Admissible lattices in $cL$-modules",
+      "label": "sec5a2",
+      "source_lines": [
+        14118,
+        14952
+      ],
+      "source_chars": [
+        731291,
+        775600
+      ],
+      "source_bytes": [
+        731291,
+        775600
+      ],
+      "bytes": 44309,
+      "sha256": "d64093fdd47cc70a6e8c503d3b6f0ca06783bb05114248c533a528c5715e1cfa",
+      "tex_path": "units/tex/033-chapter-4-section-4.tex",
+      "text_path": "units/text/033-chapter-4-section-4.txt"
+    },
+    {
+      "id": "geck-v3.chapter.4.section.5",
+      "order": 34,
+      "kind": "section",
+      "chapter": 4,
+      "section": 5,
+      "title_tex": "The elements $\\bar{x}_\\alpha(\\zeta;V,\\cB)$ in \n$G_K(V,\\cB)$",
+      "title_text": "The elements $x_alpha(zeta;V,cB)$ in $G_K(V,cB)$",
+      "label": "relsGp",
+      "source_lines": [
+        14953,
+        15833
+      ],
+      "source_chars": [
+        775600,
+        821983
+      ],
+      "source_bytes": [
+        775600,
+        821983
+      ],
+      "bytes": 46383,
+      "sha256": "12221b3b9bf523c7bb07265eb37c3315247fd03bd97c24f86317287368ce32d2",
+      "tex_path": "units/tex/034-chapter-4-section-5.tex",
+      "text_path": "units/text/034-chapter-4-section-5.txt"
+    },
+    {
+      "id": "geck-v3.chapter.4.section.6",
+      "order": 35,
+      "kind": "section",
+      "chapter": 4,
+      "section": 6,
+      "title_tex": "The diagonal and monomial subgroups",
+      "title_text": "The diagonal and monomial subgroups",
+      "label": "secdiagII",
+      "source_lines": [
+        15834,
+        16712
+      ],
+      "source_chars": [
+        821983,
+        867391
+      ],
+      "source_bytes": [
+        821983,
+        867391
+      ],
+      "bytes": 45408,
+      "sha256": "88da8658fac525ac5bdd77b02669aa7a08bc7564a032125ea9efea884aa3e2b8",
+      "tex_path": "units/tex/035-chapter-4-section-6.tex",
+      "text_path": "units/text/035-chapter-4-section-6.txt"
+    },
+    {
+      "id": "geck-v3.chapter.4.section.7",
+      "order": 36,
+      "kind": "section",
+      "chapter": 4,
+      "section": 7,
+      "title_tex": "Chevalley groups of type $A_1$",
+      "title_text": "Chevalley groups of type $A_1$",
+      "label": "secA1",
+      "source_lines": [
+        16713,
+        17174
+      ],
+      "source_chars": [
+        867391,
+        893215
+      ],
+      "source_bytes": [
+        867391,
+        893215
+      ],
+      "bytes": 25824,
+      "sha256": "9c6f7b8d168bc0dbab73211c05c1c371b19c29add02ab2a5ddb2080bc536e39d",
+      "tex_path": "units/tex/036-chapter-4-section-7.tex",
+      "text_path": "units/text/036-chapter-4-section-7.txt"
+    },
+    {
+      "id": "geck-v3.chapter.4.notes",
+      "order": 37,
+      "kind": "chapter-notes",
+      "chapter": 4,
+      "section": null,
+      "title_tex": "Notes on Chapter~\\ref{chap4}",
+      "title_text": "Notes on Chapter [chap4]",
+      "label": null,
+      "source_lines": [
+        17175,
+        17316
+      ],
+      "source_chars": [
+        893215,
+        901726
+      ],
+      "source_bytes": [
+        893215,
+        901726
+      ],
+      "bytes": 8511,
+      "sha256": "7da40021c84350710176adce84885ec5b96c81872b85a46a53673bbac1327944",
+      "tex_path": "units/tex/037-chapter-4-notes.tex",
+      "text_path": "units/text/037-chapter-4-notes.txt"
+    },
+    {
+      "id": "geck-v3.appendix.marker",
+      "order": 38,
+      "kind": "appendix-marker",
+      "chapter": "appendix",
+      "section": null,
+      "title_tex": "Appendix",
+      "title_text": "Appendix",
+      "label": null,
+      "source_lines": [
+        17317,
+        17320
+      ],
+      "source_chars": [
+        901726,
+        901829
+      ],
+      "source_bytes": [
+        901726,
+        901829
+      ],
+      "bytes": 103,
+      "sha256": "07f87952a4b2e518dff11b6effe1282304d961a91f62660520b6aa1bf00cef5d",
+      "tex_path": "units/tex/038-appendix-marker.tex",
+      "text_path": "units/text/038-appendix-marker.txt"
+    },
+    {
+      "id": "geck-v3.appendix.A.intro",
+      "order": 39,
+      "kind": "appendix-chapter",
+      "chapter": "A",
+      "section": null,
+      "title_tex": "Some complements and auxiliary results",
+      "title_text": "Some complements and auxiliary results",
+      "label": "appaux",
+      "source_lines": [
+        17321,
+        17323
+      ],
+      "source_chars": [
+        901829,
+        901966
+      ],
+      "source_bytes": [
+        901829,
+        901966
+      ],
+      "bytes": 137,
+      "sha256": "6b3684257b061dd4089531b00dc6fa26d10443bd9ffd0141ee84a7995d4c2587",
+      "tex_path": "units/tex/039-appendix-A-intro.tex",
+      "text_path": "units/text/039-appendix-A-intro.txt"
+    },
+    {
+      "id": "geck-v3.appendix.A.section.1",
+      "order": 40,
+      "kind": "section",
+      "chapter": "A",
+      "section": 1,
+      "title_tex": "Generation of $\\SL_n(K)$",
+      "title_text": "Generation of $SL_n(K)$",
+      "label": "asecSLn",
+      "source_lines": [
+        17324,
+        17422
+      ],
+      "source_chars": [
+        901966,
+        907394
+      ],
+      "source_bytes": [
+        901966,
+        907394
+      ],
+      "bytes": 5428,
+      "sha256": "4c7b7b67a8de8e02862cfa724365e9934f73ffeacc58699bdd71eeb1c5cf7007",
+      "tex_path": "units/tex/040-appendix-A-section-1.tex",
+      "text_path": "units/text/040-appendix-A-section-1.txt"
+    },
+    {
+      "id": "geck-v3.appendix.A.section.2",
+      "order": 41,
+      "kind": "section",
+      "chapter": "A",
+      "section": 2,
+      "title_tex": "Matsumoto's Lemma",
+      "title_text": "Matsumoto's Lemma",
+      "label": "asecmats",
+      "source_lines": [
+        17423,
+        17584
+      ],
+      "source_chars": [
+        907394,
+        915517
+      ],
+      "source_bytes": [
+        907394,
+        915517
+      ],
+      "bytes": 8123,
+      "sha256": "f90b80454679c0d2ce10829464862ebeeddf7adcb6211ad02d50d5df4b7de1f1",
+      "tex_path": "units/tex/041-appendix-A-section-2.tex",
+      "text_path": "units/text/041-appendix-A-section-2.txt"
+    },
+    {
+      "id": "geck-v3.backmatter.bibliography",
+      "order": 42,
+      "kind": "bibliography",
+      "chapter": null,
+      "section": null,
+      "title_tex": "Bibliography",
+      "title_text": "Bibliography",
+      "label": null,
+      "source_lines": [
+        17585,
+        18301
+      ],
+      "source_chars": [
+        915517,
+        941508
+      ],
+      "source_bytes": [
+        915517,
+        941510
+      ],
+      "bytes": 25993,
+      "sha256": "ec2434e0fb365fa6f798b7a74acc538898f6932d7f8a2e596d255327581bfd4a",
+      "tex_path": "units/tex/042-backmatter-bibliography.tex",
+      "text_path": "units/text/042-backmatter-bibliography.txt"
+    },
+    {
+      "id": "geck-v3.backmatter.index",
+      "order": 43,
+      "kind": "index",
+      "chapter": null,
+      "section": null,
+      "title_tex": "Index",
+      "title_text": "Index",
+      "label": null,
+      "source_lines": [
+        18302,
+        18531
+      ],
+      "source_chars": [
+        941508,
+        949525
+      ],
+      "source_bytes": [
+        941510,
+        949527
+      ],
+      "bytes": 8017,
+      "sha256": "a5b7e8b855dabaffb5d9e2713ff52885a9fc18258b30f4122e1d6e475efa0a8e",
+      "tex_path": "units/tex/043-backmatter-index.tex",
+      "text_path": "units/text/043-backmatter-index.txt"
+    }
+  ]
+}

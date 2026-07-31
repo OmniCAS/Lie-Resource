@@ -1,0 +1,34 @@
+schema_version: 1
+book:
+  id: carter-lie-algebras-finite-affine
+  title: Lie Algebras of Finite and Affine Type
+  author: Roger W. Carter
+  publisher: Cambridge University Press
+  series: Cambridge Studies in Advanced Mathematics 96
+  year: 2005
+  isbn: 978-0-521-85138-1
+  doi: 10.1017/CBO9780511614910
+  official_toc: https://assets.cambridge.org/97805218/51381/toc/9780521851381_toc.pdf
+chapters:
+  - {number: 1, title: Basic concepts, page: 1, phase: finite-foundations}
+  - {number: 2, title: Representations of soluble and nilpotent Lie algebras, page: 11, phase: finite-foundations}
+  - {number: 3, title: Cartan subalgebras, page: 23, phase: finite-foundations}
+  - {number: 4, title: The Cartan decomposition, page: 36, phase: finite-foundations}
+  - {number: 5, title: The root system and the Weyl group, page: 56, phase: finite-foundations}
+  - {number: 6, title: The Cartan matrix and the Dynkin diagram, page: 69, phase: finite-foundations}
+  - {number: 7, title: The existence and uniqueness theorems, page: 88, phase: finite-foundations}
+  - {number: 8, title: The simple Lie algebras, page: 121, phase: finite-foundations}
+  - {number: 9, title: Some universal constructions, page: 152, phase: finite-representation}
+  - {number: 10, title: Irreducible modules for semisimple Lie algebras, page: 176, phase: finite-representation}
+  - {number: 11, title: Further properties of the universal enveloping algebra, page: 201, phase: finite-representation}
+  - {number: 12, title: Character and dimension formulae, page: 241, phase: finite-representation}
+  - {number: 13, title: Fundamental modules for simple Lie algebras, page: 267, phase: finite-representation}
+  - {number: 14, title: Generalised Cartan matrices and Kac--Moody algebras, page: 319, phase: affine-foundations}
+  - {number: 15, title: The classification of generalised Cartan matrices, page: 336, phase: affine-foundations}
+  - {number: 16, title: The invariant form, Weyl group and root system, page: 360, phase: affine-foundations}
+  - {number: 17, title: Kac--Moody algebras of affine type, page: 386, phase: affine-structure}
+  - {number: 18, title: Realisations of affine Kac--Moody algebras, page: 416, phase: affine-structure}
+  - {number: 19, title: Some representations of symmetrisable Kac--Moody algebras, page: 452, phase: affine-representation}
+  - {number: 20, title: Representations of affine Kac--Moody algebras, page: 484, phase: affine-representation}
+  - {number: 21, title: Borcherds Lie algebras, page: 519, phase: beyond-affine}
+  - {number: appendix, title: Summary pages, page: 540, phase: reference}

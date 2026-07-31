@@ -15,6 +15,16 @@ arXiv 的默认 non-exclusive distribution license 允许 arXiv 分发投稿，�
 “任何人都可以任意再许可或重发源码”。2004 年以前的旧投稿还可能使用
 `assumed-1991-2003` 许可标记；应以每个摘要页的 `view license` 为准。
 
+同一作者的不同发布渠道必须分开记权利状态。例如，Etingof 的 arXiv TeX 使用 arXiv
+分发许可，而 MIT OCW 课程材料另用 CC BY-NC-SA 4.0；后者不能反向给 arXiv source 授权。
+
+## Canonical Geck corpus
+
+仓库固定 Geck v3 的 source URL 和 SHA-256，并提供一键本地构建。公开提交的是生成器、
+结构 manifest、标题、行号和哈希；完整 `kliech25.tex` 与分片留在 Git 忽略的
+`downloads/main-book/geck-v3/`。这使资源可实际使用，同时不把 arXiv 的分发许可误写成
+本仓库有权公开镜像或重新许可全文。
+
 ## GTM 009
 
 GTM 009 仍受 Springer 版权保护。官方电子书是购买或机构订阅内容；网络上的非官方扫描
@@ -24,6 +34,10 @@ GTM 009 仍受 Springer 版权保护。官方电子书是购买或机构订阅�
 - 官方勘误入口；
 - 原创章节摘要与概念映射；
 - 对合法取得副本进行本地处理的脚本和方法。
+
+Roger W. Carter 的 *Lie Algebras of Finite and Affine Type* 同样是 Cambridge 版权教材。
+仓库可以提交官方目录衍生的章节元数据和本地处理工具，但不能提交未经授权的整书 PDF、
+OCR 或 TeX。用户合法持有的副本可接入本地 corpus。
 
 ## 提交第三方材料前
 

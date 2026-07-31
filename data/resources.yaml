@@ -22,6 +22,27 @@ resources:
       redistributable: false
     notes: No official TeX source is published; do not mirror unlicensed scans or full-book OCR transcriptions.
 
+  - id: carter-lie-algebras-finite-affine
+    title: Lie Algebras of Finite and Affine Type
+    authors: [Roger W. Carter]
+    year: 2005
+    kind: textbook
+    topics: [lie-algebra, root-system, cartan-matrix, highest-weight]
+    urls:
+      canonical: https://www.cambridge.org/core/books/lie-algebras-of-finite-and-affine-type/4E6820728C16DC1F812860C974FBB4F6
+      doi: https://doi.org/10.1017/CBO9780511614910
+      toc: https://assets.cambridge.org/97805218/51381/toc/9780521851381_toc.pdf
+    access:
+      status: subscription
+      notes: Cambridge Studies in Advanced Mathematics 96; used as the finite/affine comparison text.
+    source:
+      available: false
+    reuse:
+      status: all-rights-reserved
+      license: Cambridge University Press copyright
+      redistributable: false
+    notes: No authorized complete TeX source is known; use only for chapter-level cross-reference.
+
   - id: etingof-lie-groups-lie-algebras
     title: Lie Groups and Lie Algebras
     authors: [Pavel Etingof]
@@ -34,12 +55,9 @@ resources:
       html: https://arxiv.org/html/2201.09397
       source: https://arxiv.org/src/2201.09397
       license: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
-      course: https://ocw.mit.edu/courses/18-755-lie-groups-and-lie-algebras-ii-spring-2024/
-      course_pdf: https://ocw.mit.edu/courses/18-755-lie-groups-and-lie-algebras-ii-spring-2024/mit18_755_s24_lec_full.pdf
-      course_license: https://creativecommons.org/licenses/by-nc-sa/4.0/
     access:
       status: open-read
-      notes: Expanded two-semester MIT notes; OCW course materials use CC BY-NC-SA 4.0 unless otherwise noted.
+      notes: Expanded two-semester MIT notes distributed through arXiv.
     source:
       available: true
       fetcher: arxiv
@@ -48,34 +66,60 @@ resources:
       entrypoint: LGLA.tex
     reuse:
       status: license-review
-      license: arXiv non-exclusive distribution; OCW materials CC BY-NC-SA 4.0
-      redistributable: conditional
+      license: arXiv non-exclusive distribution
+      redistributable: false
+      notes: The arXiv TeX source is not licensed for downstream republication.
     notes: Prefer the official arXiv HTML or source for machine processing.
+
+  - id: mit-18-755-lie-groups-lie-algebras-ii
+    title: 18.755 Lie Groups and Lie Algebras II
+    authors: [Pavel Etingof]
+    year: 2024
+    kind: course-materials
+    topics: [lie-algebra, semisimple, root-system, weyl-group, highest-weight, weyl-character]
+    urls:
+      canonical: https://ocw.mit.edu/courses/18-755-lie-groups-and-lie-algebras-ii-spring-2024/
+      pdf: https://ocw.mit.edu/courses/18-755-lie-groups-and-lie-algebras-ii-spring-2024/mit18_755_s24_lec_full.pdf
+      license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+    access:
+      status: open-read
+      notes: MIT OpenCourseWare course materials; this record is separate from the arXiv TeX artifact.
+    source:
+      available: false
+    reuse:
+      status: open-license
+      license: CC-BY-NC-SA-4.0
+      redistributable: true
+      notes: Attribution, noncommercial use, and share-alike conditions apply to the OCW materials.
 
   - id: geck-lie-algebras-chevalley-groups
     title: A Course on Lie Algebras and Chevalley Groups
     authors: [Meinolf Geck]
     year: 2024
     kind: lecture-notes
+    role: canonical-main-book
     topics: [lie-algebra, semisimple, root-system, cartan-matrix, highest-weight, chevalley-basis, chevalley-groups]
     urls:
       canonical: https://arxiv.org/abs/2404.11472
-      pdf: https://arxiv.org/pdf/2404.11472
-      source: https://arxiv.org/src/2404.11472
+      pdf: https://arxiv.org/pdf/2404.11472v3
+      source: https://arxiv.org/src/2404.11472v3
       license: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
     access:
       status: open-read
       notes: Graduate notes with algorithmic treatment and extensive Chevalley-group material.
     source:
       available: true
+      complete: true
       fetcher: arxiv
+      version: v3
       archive_format: tar.gz
-      archive_filename: geck-2404.11472.tar.gz
+      archive_filename: geck-2404.11472v3.tar.gz
       entrypoint: kliech25.tex
     reuse:
       status: license-review
       license: arXiv non-exclusive distribution
-      redistributable: conditional
+      redistributable: false
+      notes: Build locally from arXiv; do not mirror or relicense the complete source in this repository.
 
   - id: hall-elementary-groups-representations
     title: An Elementary Introduction to Groups and Representations
@@ -100,7 +144,8 @@ resources:
     reuse:
       status: license-review
       license: arXiv assumed non-exclusive distribution (1991-2003)
-      redistributable: conditional
+      redistributable: false
+      notes: The historical arXiv distribution status does not grant downstream republication rights.
 
   - id: milne-lie-algebras-algebraic-groups-lie-groups
     title: Lie Algebras, Algebraic Groups, and Lie Groups
