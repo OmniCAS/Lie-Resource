@@ -7,18 +7,27 @@
 只处理自己合法取得或许可允许处理的副本。不要把受版权保护的整书 PDF、OCR 或 TeX
 推送到 public 仓库；不要在未检查服务条款前把整本书上传给云端 OCR/LLM。
 
-## 1. 优先使用 born-digital 源码
+## 1. 先构建 canonical textbook
 
-Etingof、Geck 和 Hall 在 arXiv 提供 TeX source。下载到默认被 Git 忽略的目录：
+Geck v3 是固定主书；不需要手动下载或猜 archive 结构：
+
+```bash
+python scripts/build_main_book.py
+python scripts/main_book.py verify
+```
+
+该命令会校验固定 archive SHA-256，拒绝符号链接和目录穿越，安全提取完整 source，并生成
+43 个结构化 TeX 单元（含前后置材料）、检索投影和 manifest。所有 TeX 单元必须能够
+逐字节重建原始 `kliech25.tex`，否则构建失败。
+
+其他 arXiv source 仍可单独下载：
 
 ```bash
 python scripts/fetch_arxiv_source.py --list
 python scripts/fetch_arxiv_source.py --id etingof-lie-groups-lie-algebras
-python scripts/fetch_arxiv_source.py --id geck-lie-algebras-chevalley-groups
 ```
 
-脚本只下载、不自动解压，并保存来源、许可、文件大小和 SHA-256 元数据。解压前应检查
-archive 内容。
+下载器保存来源、许可、文件大小和 SHA-256；除 canonical 构建器外，不会自动解压 archive。
 
 ## 2. 为 PDF 建立无损基线
 

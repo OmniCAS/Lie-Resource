@@ -1,0 +1,58 @@
+schema_version: 1
+mainline_id: geck-lie-mainline-v3
+status: canonical
+canonical_resource_id: geck-lie-algebras-chevalley-groups
+title: A Course on Lie Algebras and Chevalley Groups
+author: Meinolf Geck
+source:
+  arxiv_id: "2404.11472"
+  version: v3
+  source_url: https://arxiv.org/src/2404.11472v3
+  archive_filename: geck-2404.11472v3.tar.gz
+  archive_sha256: 5358c0ae06e1957b13a77eb70196028fb174c92ce5bbd4645c3937770abf8cca
+  entrypoint: kliech25.tex
+  entrypoint_sha256: 3090887c4c6ea3f707b2ee44830ab37fffe748847226ecf0649958d3aaf8d855
+  entrypoint_bytes: 949527
+  entrypoint_lines: 18531
+  complete_source: true
+corpus:
+  build_command: python scripts/build_main_book.py
+  local_root: downloads/main-book/geck-v3
+  published_manifest: data/main-book-manifest.json
+  source_of_truth: upstream-tex
+  unit_format: tex
+  search_projection: comment-stripped-tex
+  exact_reconstruction_required: true
+  expected_unit_count: 43
+  public_full_text: false
+  public_full_text_reason: The arXiv non-exclusive distribution license does not by itself authorize mirroring a transformed full book.
+task_policy:
+  default_book: geck-lie-mainline-v3
+  default_locator: unit_id
+  require_source_lines: true
+  supplements_must_not_replace_mainline_order: true
+route:
+  - id: algebra-and-lie-foundations
+    source_chapter: 1
+    outcome: Non-associative algebras, matrix Lie algebras, solvable and semisimple algebras, representations, Lie's theorem, and classical examples.
+  - id: semisimple-structure
+    source_chapter: 2
+    outcome: Weights, Cartan--Killing types, Weyl groups, semisimplicity, structure constants, and canonical bases.
+  - id: roots-cartan-and-finite-type
+    source_chapter: 3
+    outcome: Generalised Cartan matrices, finite root systems, a Kac--Moody bridge, and the first Chevalley-group construction.
+  - id: highest-weight-and-chevalley-groups
+    source_chapter: 4
+    outcome: Weight lattices, minuscule weights, highest-weight modules, admissible lattices, and Chevalley groups.
+  - id: auxiliary-results
+    source_chapter: appendix
+    outcome: Supporting results used by the canonical development.
+supplements:
+  - resource_id: humphreys-gtm009
+    role: classical finite-dimensional comparison and exercise order
+  - resource_id: carter-lie-algebras-finite-affine
+    role: finite/affine comparison and later affine extension
+  - resource_id: etingof-lie-groups-lie-algebras
+    role: universal enveloping algebras, PBW, Lie groups, and alternate representation proofs
+  - resource_id: mit-18-755-lie-groups-lie-algebras-ii
+    role: separately licensed OCW course PDF and exercises

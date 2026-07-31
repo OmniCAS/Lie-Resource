@@ -1,5 +1,5 @@
-name: Suggest a Lie theory resource
-description: Propose a textbook, lecture note, source archive, or computational resource
+name: Suggest a corpus source or supplement
+description: Propose an actual source artifact, textbook corpus, or mainline supplement
 title: "[Resource] "
 body:
   - type: input
@@ -13,6 +13,13 @@ body:
     attributes:
       label: Canonical URL
       description: Prefer the publisher, author, arXiv, or official repository.
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Complete source or artifact URL
+      description: Link to TeX, a source archive, a repository, or another directly usable artifact; explain if unavailable.
     validations:
       required: true
   - type: input
@@ -34,6 +41,8 @@ body:
     attributes:
       label: Checks
       options:
+        - label: I explained how this produces a directly usable resource rather than only adding a link.
+          required: true
         - label: I distinguished free-to-read access from redistribution permission.
           required: true
         - label: I am not attaching an unauthorized scan or full-book transcription.

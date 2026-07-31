@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "lie-resource"
-version = "0.1.0"
-description = "Curated Lie theory resources and machine-readable study data"
+version = "0.2.0"
+description = "Reproducible, chapter-addressable Lie theory textbook corpus"
 readme = "README.en.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }

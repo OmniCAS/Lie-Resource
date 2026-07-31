@@ -1,13 +1,17 @@
 site_name: Lie Resource
-site_description: Curated Lie theory resources, study maps, and machine-readable data
+site_description: Reproducible, chapter-addressable Lie theory textbook corpus
 repo_url: https://github.com/OmniCAS/Lie-Resource
 repo_name: OmniCAS/Lie-Resource
 edit_uri: edit/main/docs/
 
 nav:
   - 首页: index.md
-  - GTM 009 导读: gtm009.md
-  - 学习路线: learning-path.md
+  - 主书与完整语料: main-book.md
+  - 按主书学习: learning-path.md
+  - 教材对照:
+      - GTM 009 导读: gtm009.md
+      - Geck / GTM9 / Carter / Etingof: source-alignment.md
+      - 补充资源: open-resources.md
   - 理论笔记:
       - 基础结构: theory/foundations.md
       - 半单李代数: theory/semisimple.md
@@ -16,9 +20,6 @@ nav:
       - Chevalley 理论: theory/chevalley.md
   - 概念图: concept-map.md
   - 中英术语表: glossary.md
-  - 资源:
-      - 开放资源: open-resources.md
-      - 章节对齐: source-alignment.md
   - 数据与处理:
       - 文档处理: text-processing.md
       - 数据模式: data-schema.md
