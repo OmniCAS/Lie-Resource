@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Documentation build
+site/
+
+# Downloaded third-party material (never commit by default)
+downloads/
+vendor/
+
+# Editor and OS
+.DS_Store
+.idea/
+.vscode/

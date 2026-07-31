@@ -1,0 +1,190 @@
+schema_version: 1
+updated: "2026-07-31"
+resources:
+  - id: humphreys-gtm009
+    title: Introduction to Lie Algebras and Representation Theory
+    authors: [James E. Humphreys]
+    year: 1972
+    kind: textbook
+    topics: [lie-algebra, semisimple, root-system, highest-weight, chevalley-basis]
+    urls:
+      canonical: https://link.springer.com/book/10.1007/978-1-4612-6398-2
+      doi: https://doi.org/10.1007/978-1-4612-6398-2
+      extras: https://extras.springer.com/?query=978-0-387-90053-7
+    access:
+      status: subscription
+      notes: Official PDF is available by purchase or institutional access and is based on scanned pages with OCR.
+    source:
+      available: false
+    reuse:
+      status: all-rights-reserved
+      license: Springer copyright
+      redistributable: false
+    notes: No official TeX source is published; do not mirror unlicensed scans or full-book OCR transcriptions.
+
+  - id: etingof-lie-groups-lie-algebras
+    title: Lie Groups and Lie Algebras
+    authors: [Pavel Etingof]
+    year: 2022
+    kind: lecture-notes
+    topics: [lie-algebra, semisimple, root-system, weyl-group, highest-weight, weyl-character]
+    urls:
+      canonical: https://arxiv.org/abs/2201.09397
+      pdf: https://arxiv.org/pdf/2201.09397
+      html: https://arxiv.org/html/2201.09397
+      source: https://arxiv.org/src/2201.09397
+      license: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+      course: https://ocw.mit.edu/courses/18-755-lie-groups-and-lie-algebras-ii-spring-2024/
+      course_pdf: https://ocw.mit.edu/courses/18-755-lie-groups-and-lie-algebras-ii-spring-2024/mit18_755_s24_lec_full.pdf
+      course_license: https://creativecommons.org/licenses/by-nc-sa/4.0/
+    access:
+      status: open-read
+      notes: Expanded two-semester MIT notes; OCW course materials use CC BY-NC-SA 4.0 unless otherwise noted.
+    source:
+      available: true
+      fetcher: arxiv
+      archive_format: tar.gz
+      archive_filename: etingof-2201.09397.tar.gz
+      entrypoint: LGLA.tex
+    reuse:
+      status: license-review
+      license: arXiv non-exclusive distribution; OCW materials CC BY-NC-SA 4.0
+      redistributable: conditional
+    notes: Prefer the official arXiv HTML or source for machine processing.
+
+  - id: geck-lie-algebras-chevalley-groups
+    title: A Course on Lie Algebras and Chevalley Groups
+    authors: [Meinolf Geck]
+    year: 2024
+    kind: lecture-notes
+    topics: [lie-algebra, semisimple, root-system, cartan-matrix, highest-weight, chevalley-basis, chevalley-groups]
+    urls:
+      canonical: https://arxiv.org/abs/2404.11472
+      pdf: https://arxiv.org/pdf/2404.11472
+      source: https://arxiv.org/src/2404.11472
+      license: http://arxiv.org/licenses/nonexclusive-distrib/1.0/
+    access:
+      status: open-read
+      notes: Graduate notes with algorithmic treatment and extensive Chevalley-group material.
+    source:
+      available: true
+      fetcher: arxiv
+      archive_format: tar.gz
+      archive_filename: geck-2404.11472.tar.gz
+      entrypoint: kliech25.tex
+    reuse:
+      status: license-review
+      license: arXiv non-exclusive distribution
+      redistributable: conditional
+
+  - id: hall-elementary-groups-representations
+    title: An Elementary Introduction to Groups and Representations
+    authors: [Brian C. Hall]
+    year: 2000
+    kind: lecture-notes
+    topics: [lie-algebra, representation, sl2-theory, root-system, highest-weight]
+    urls:
+      canonical: https://arxiv.org/abs/math-ph/0005032
+      pdf: https://arxiv.org/pdf/math-ph/0005032
+      source: https://arxiv.org/src/math-ph/0005032
+      license: http://arxiv.org/licenses/assumed-1991-2003/
+    access:
+      status: open-read
+      notes: Elementary matrix-Lie-group route; an expanded version became Springer GTM 222.
+    source:
+      available: true
+      fetcher: arxiv
+      archive_format: gzipped-tex
+      archive_filename: hall-math-ph-0005032.tex.gz
+      entrypoint: notesp.tex
+    reuse:
+      status: license-review
+      license: arXiv assumed non-exclusive distribution (1991-2003)
+      redistributable: conditional
+
+  - id: milne-lie-algebras-algebraic-groups-lie-groups
+    title: Lie Algebras, Algebraic Groups, and Lie Groups
+    authors: [James S. Milne]
+    year: 2013
+    kind: lecture-notes
+    topics: [lie-algebra, semisimple, root-system, representation, chevalley-groups]
+    urls:
+      canonical: https://www.jmilne.org/math/CourseNotes/
+      pdf: https://www.jmilne.org/math/CourseNotes/LAG.pdf
+    access:
+      status: author-posted
+      notes: Free author-hosted PDF.
+    source:
+      available: false
+    reuse:
+      status: limited-permission
+      license: Copyright; single paper copies for noncommercial personal use are allowed.
+      redistributable: false
+
+  - id: imperial-math70062-lie-algebras
+    title: MATH70062 Lie Algebras Notes
+    authors: [Sidharth Hariharan]
+    contributors: [Ambrus Pal (lecturer)]
+    year: 2024
+    kind: course-notes
+    topics: [lie-algebra, solvable, representation, killing-form, cartan-subalgebra, root-space-decomposition]
+    urls:
+      canonical: https://github.com/thefundamentaltheor3m/LieAlgebrasNotes
+      pdf: https://thefundamentaltheor3m.github.io/LieAlgebrasNotes/main.pdf
+      source: https://github.com/thefundamentaltheor3m/LieAlgebrasNotes
+      license: https://github.com/thefundamentaltheor3m/LieAlgebrasNotes/blob/main/LICENSE
+    access:
+      status: open-read
+      notes: Work-in-progress student notes for an Imperial College course.
+    source:
+      available: true
+      fetcher: git
+      entrypoint: main.tex
+    reuse:
+      status: open-license
+      license: Apache-2.0
+      redistributable: true
+
+  - id: gharib-lie-groups-notes
+    title: Lie Groups and Lie Algebras Course Notes
+    authors: [Jonny Evans]
+    year: 2020
+    kind: course-notes
+    topics: [lie-algebra, representation, sl2-theory, root-system, highest-weight]
+    urls:
+      canonical: https://github.com/gharib85/lie-grp
+      source: https://github.com/gharib85/lie-grp
+      license: https://github.com/gharib85/lie-grp/blob/master/LICENSE
+    access:
+      status: open-read
+      notes: TeX lecture notes, problem sheets, and solutions with a Lie-group-first viewpoint.
+    source:
+      available: true
+      fetcher: git
+      entrypoint: notizen.tex
+    reuse:
+      status: open-license
+      license: CC-BY-SA-4.0
+      redistributable: true
+
+  - id: gausyu-humphreys-solutions
+    title: Solutions for Exercises in Humphreys GTM 9
+    authors: [GauSyu contributors]
+    year: 2015
+    kind: exercise-solutions
+    topics: [lie-algebra, semisimple, root-system, highest-weight]
+    urls:
+      canonical: https://github.com/GauSyu/Humphreys
+      source: https://github.com/GauSyu/Humphreys
+    access:
+      status: public-repository
+      notes: TeX solutions organized by the seven GTM 9 chapters.
+    source:
+      available: true
+      fetcher: git
+      entrypoint: Main.tex
+    reuse:
+      status: no-license
+      license: No license declared
+      redistributable: false
+    notes: Link for reference only; do not copy content into this repository without permission.

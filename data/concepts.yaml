@@ -1,0 +1,254 @@
+schema_version: 1
+concepts:
+  - id: lie-algebra
+    name_en: Lie algebra
+    name_zh: 李代数
+    category: foundations
+    summary: A vector space with an alternating bilinear bracket satisfying the Jacobi identity.
+    prerequisites: []
+  - id: lie-bracket
+    name_en: Lie bracket
+    name_zh: 李括号
+    category: foundations
+    summary: The alternating bilinear operation defining a Lie algebra.
+    prerequisites: [lie-algebra]
+  - id: subalgebra
+    name_en: Lie subalgebra
+    name_zh: 李子代数
+    category: foundations
+    summary: A linear subspace closed under the Lie bracket.
+    prerequisites: [lie-algebra]
+  - id: ideal
+    name_en: Ideal
+    name_zh: 理想
+    category: foundations
+    summary: A subspace stable under bracketing with the ambient Lie algebra.
+    prerequisites: [subalgebra]
+  - id: quotient
+    name_en: Quotient Lie algebra
+    name_zh: 商李代数
+    category: foundations
+    summary: The Lie algebra induced on the quotient by an ideal.
+    prerequisites: [ideal]
+  - id: representation
+    name_en: Representation
+    name_zh: 表示
+    category: foundations
+    summary: A Lie algebra homomorphism into an endomorphism Lie algebra.
+    prerequisites: [lie-algebra]
+  - id: adjoint-representation
+    name_en: Adjoint representation
+    name_zh: 伴随表示
+    category: foundations
+    summary: The representation ad(x)(y) = [x,y].
+    prerequisites: [representation, lie-bracket]
+  - id: derivation
+    name_en: Derivation
+    name_zh: 导子
+    category: foundations
+    summary: A linear map satisfying the derivation rule for the Lie bracket.
+    prerequisites: [lie-bracket]
+  - id: solvable
+    name_en: Solvable Lie algebra
+    name_zh: 可解李代数
+    category: structure
+    summary: A Lie algebra whose derived series terminates at zero.
+    prerequisites: [ideal]
+  - id: nilpotent
+    name_en: Nilpotent Lie algebra
+    name_zh: 幂零李代数
+    category: structure
+    summary: A Lie algebra whose lower central series terminates at zero.
+    prerequisites: [ideal]
+  - id: engel-theorem
+    name_en: Engel theorem
+    name_zh: Engel 定理
+    category: structure
+    summary: Nilpotence is detected by nilpotence of all adjoint operators.
+    prerequisites: [nilpotent, adjoint-representation]
+  - id: lie-theorem
+    name_en: Lie theorem
+    name_zh: Lie 定理
+    category: structure
+    summary: Finite-dimensional representations of solvable Lie algebras triangularize under standard hypotheses.
+    prerequisites: [solvable, representation]
+  - id: jordan-chevalley
+    name_en: Jordan-Chevalley decomposition
+    name_zh: Jordan-Chevalley 分解
+    category: structure
+    summary: An operator or suitable Lie-algebra element decomposes into commuting semisimple and nilpotent parts.
+    prerequisites: [representation]
+  - id: radical
+    name_en: Solvable radical
+    name_zh: 可解根基
+    category: semisimple
+    summary: The largest solvable ideal of a finite-dimensional Lie algebra.
+    prerequisites: [solvable, ideal]
+  - id: semisimple
+    name_en: Semisimple Lie algebra
+    name_zh: 半单李代数
+    category: semisimple
+    summary: A finite-dimensional Lie algebra with zero solvable radical.
+    prerequisites: [radical]
+  - id: reductive
+    name_en: Reductive Lie algebra
+    name_zh: 约化李代数
+    category: semisimple
+    summary: A Lie algebra whose adjoint representation is completely reducible in characteristic zero.
+    prerequisites: [semisimple, representation]
+  - id: killing-form
+    name_en: Killing form
+    name_zh: Killing 型
+    category: semisimple
+    summary: The trace form kappa(x,y) = tr(ad(x)ad(y)).
+    prerequisites: [adjoint-representation]
+  - id: cartan-criterion
+    name_en: Cartan criteria
+    name_zh: Cartan 判据
+    category: semisimple
+    summary: Trace-form criteria for solvability and semisimplicity in characteristic zero.
+    prerequisites: [killing-form, semisimple, solvable]
+  - id: complete-reducibility
+    name_en: Complete reducibility
+    name_zh: 完全可约性
+    category: semisimple
+    summary: Every finite-dimensional module decomposes into irreducibles for a semisimple Lie algebra.
+    prerequisites: [semisimple, representation]
+  - id: sl2-theory
+    name_en: sl2 representation theory
+    name_zh: sl2 表示论
+    category: semisimple
+    summary: Highest-weight classification and weight strings for the rank-one simple Lie algebra.
+    prerequisites: [complete-reducibility]
+  - id: cartan-subalgebra
+    name_en: Cartan subalgebra
+    name_zh: Cartan 子代数
+    category: roots
+    summary: A nilpotent self-normalizing subalgebra; in the complex semisimple case, a maximal toral subalgebra.
+    prerequisites: [semisimple, nilpotent]
+  - id: root-space-decomposition
+    name_en: Root-space decomposition
+    name_zh: 根空间分解
+    category: roots
+    summary: The eigenspace decomposition of the adjoint representation relative to a Cartan subalgebra.
+    prerequisites: [cartan-subalgebra, adjoint-representation]
+  - id: root-system
+    name_en: Root system
+    name_zh: 根系
+    category: roots
+    summary: A finite reflection-stable configuration encoding semisimple Lie-algebra structure.
+    prerequisites: [root-space-decomposition, sl2-theory]
+  - id: coroot
+    name_en: Coroot
+    name_zh: 余根
+    category: roots
+    summary: The dual root controlling integral pairings and root reflections.
+    prerequisites: [root-system]
+  - id: simple-root
+    name_en: Simple root
+    name_zh: 简单根
+    category: roots
+    summary: A member of the distinguished basis associated with a positive root system.
+    prerequisites: [root-system]
+  - id: weyl-group
+    name_en: Weyl group
+    name_zh: Weyl 群
+    category: roots
+    summary: The finite group generated by reflections in roots.
+    prerequisites: [root-system, coroot]
+  - id: cartan-matrix
+    name_en: Cartan matrix
+    name_zh: Cartan 矩阵
+    category: roots
+    summary: The integral matrix of simple-root and simple-coroot pairings.
+    prerequisites: [simple-root, coroot]
+  - id: dynkin-diagram
+    name_en: Dynkin diagram
+    name_zh: Dynkin 图
+    category: roots
+    summary: A graph encoding a finite-type Cartan matrix.
+    prerequisites: [cartan-matrix]
+  - id: root-lattice
+    name_en: Root lattice
+    name_zh: 根格
+    category: roots
+    summary: The integer lattice generated by the roots.
+    prerequisites: [simple-root]
+  - id: weight-lattice
+    name_en: Weight lattice
+    name_zh: 权格
+    category: roots
+    summary: The lattice of weights integral on all simple coroots.
+    prerequisites: [coroot]
+  - id: universal-enveloping
+    name_en: Universal enveloping algebra
+    name_zh: 泛包络代数
+    category: construction
+    summary: The associative algebra representing Lie-algebra modules as modules over an associative algebra.
+    prerequisites: [lie-algebra]
+  - id: pbw-theorem
+    name_en: Poincare-Birkhoff-Witt theorem
+    name_zh: PBW 定理
+    category: construction
+    summary: Ordered monomials form a basis of the universal enveloping algebra.
+    prerequisites: [universal-enveloping]
+  - id: serre-presentation
+    name_en: Serre presentation
+    name_zh: Serre 生成关系
+    category: construction
+    summary: A presentation of a semisimple Lie algebra from its Cartan matrix.
+    prerequisites: [cartan-matrix, pbw-theorem]
+  - id: weight-space
+    name_en: Weight-space decomposition
+    name_zh: 权空间分解
+    category: representations
+    summary: The simultaneous eigenspace decomposition of a module relative to a Cartan subalgebra.
+    prerequisites: [representation, cartan-subalgebra]
+  - id: highest-weight
+    name_en: Highest-weight module
+    name_zh: 最高权模
+    category: representations
+    summary: A module generated by a weight vector annihilated by all positive-root operators.
+    prerequisites: [weight-space, simple-root]
+  - id: finite-dimensional-irrep-classification
+    name_en: Classification of finite-dimensional irreducibles
+    name_zh: 有限维不可约表示分类
+    category: representations
+    summary: Dominant integral weights classify finite-dimensional irreducible modules.
+    prerequisites: [highest-weight, sl2-theory, weight-lattice]
+  - id: formal-character
+    name_en: Formal character
+    name_zh: 形式特征标
+    category: representations
+    summary: A group-ring sum recording weights with multiplicity.
+    prerequisites: [weight-space]
+  - id: weyl-character
+    name_en: Weyl character formula
+    name_zh: Weyl 特征标公式
+    category: representations
+    summary: The alternating Weyl-group formula for an irreducible highest-weight character.
+    prerequisites: [finite-dimensional-irrep-classification, formal-character, weyl-group]
+  - id: kostant-multiplicity
+    name_en: Kostant multiplicity formula
+    name_zh: Kostant 重数公式
+    category: representations
+    summary: A Weyl-group and partition-function formula for weight multiplicities.
+    prerequisites: [weyl-character]
+  - id: chevalley-basis
+    name_en: Chevalley basis
+    name_zh: Chevalley 基
+    category: chevalley
+    summary: A root-adapted basis with integral structure constants.
+    prerequisites: [root-space-decomposition, simple-root]
+  - id: integral-form
+    name_en: Integral form
+    name_zh: 整数形式
+    category: chevalley
+    summary: A lattice or algebra over the integers recovering the original object after scalar extension.
+    prerequisites: [chevalley-basis]
+  - id: chevalley-groups
+    name_en: Chevalley groups
+    name_zh: Chevalley 群
+    category: chevalley
+    summary: Groups over arbitrary fields constructed uniformly from root data and integral forms.
+    prerequisites: [integral-form, representation]

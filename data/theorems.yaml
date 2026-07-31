@@ -1,0 +1,75 @@
+schema_version: 1
+default_context: Finite-dimensional Lie algebras over a field of characteristic zero; algebraically closed where root or highest-weight theory is used.
+theorems:
+  - id: engel
+    name_en: Engel theorem
+    name_zh: Engel 定理
+    statement: If every adjoint operator of a finite-dimensional Lie algebra is nilpotent, then the Lie algebra is nilpotent.
+    concepts: [engel-theorem, nilpotent, adjoint-representation]
+    gtm009: {chapter: 1, section: 3}
+  - id: lie-triangularization
+    name_en: Lie theorem
+    name_zh: Lie 定理
+    statement: Over an algebraically closed field of characteristic zero, every nonzero finite-dimensional module of a solvable Lie algebra has a common weight vector.
+    concepts: [lie-theorem, solvable, representation]
+    gtm009: {chapter: 2, section: 4}
+  - id: cartan-semisimplicity
+    name_en: Cartan semisimplicity criterion
+    name_zh: Cartan 半单判据
+    statement: In characteristic zero, a finite-dimensional Lie algebra is semisimple exactly when its Killing form is nondegenerate.
+    concepts: [cartan-criterion, killing-form, semisimple]
+    gtm009: {chapter: 2, section: 5}
+  - id: weyl-complete-reducibility
+    name_en: Weyl complete reducibility theorem
+    name_zh: Weyl 完全可约定理
+    statement: Every finite-dimensional module over a semisimple Lie algebra in characteristic zero is completely reducible.
+    concepts: [complete-reducibility, semisimple, representation]
+    gtm009: {chapter: 2, section: 6}
+  - id: sl2-classification
+    name_en: Finite-dimensional sl2 classification
+    name_zh: sl2 有限维不可约表示分类
+    statement: Finite-dimensional irreducible sl2-modules are indexed by a nonnegative integral highest weight n and have dimension n+1.
+    concepts: [sl2-theory, highest-weight]
+    gtm009: {chapter: 2, section: 7}
+  - id: semisimple-root-decomposition
+    name_en: Root-space decomposition
+    name_zh: 半单李代数根空间分解
+    statement: A complex semisimple Lie algebra decomposes into its Cartan subalgebra and one-dimensional root spaces.
+    concepts: [root-space-decomposition, cartan-subalgebra, root-system]
+    gtm009: {chapter: 2, section: 8}
+  - id: finite-root-system-classification
+    name_en: Classification of irreducible finite root systems
+    name_zh: 不可约有限根系分类
+    statement: Irreducible reduced finite root systems have Dynkin types A, B, C, D, E, F, or G.
+    concepts: [root-system, dynkin-diagram, cartan-matrix]
+    gtm009: {chapter: 3, section: 11}
+  - id: pbw
+    name_en: Poincare-Birkhoff-Witt theorem
+    name_zh: PBW 定理
+    statement: Ordered monomials in an ordered basis of a Lie algebra form a vector-space basis of its universal enveloping algebra.
+    concepts: [pbw-theorem, universal-enveloping]
+    gtm009: {chapter: 5, section: 17}
+  - id: serre
+    name_en: Serre theorem
+    name_zh: Serre 定理
+    statement: The generators and Serre relations associated with a finite-type Cartan matrix present the corresponding semisimple Lie algebra.
+    concepts: [serre-presentation, cartan-matrix, dynkin-diagram]
+    gtm009: {chapter: 5, section: 18}
+  - id: highest-weight-classification
+    name_en: Highest-weight classification
+    name_zh: 最高权分类定理
+    statement: Dominant integral weights are in bijection with finite-dimensional irreducible modules of a complex semisimple Lie algebra.
+    concepts: [finite-dimensional-irrep-classification, highest-weight, weight-lattice]
+    gtm009: {chapter: 6, section: 21}
+  - id: weyl-character-formula
+    name_en: Weyl character formula
+    name_zh: Weyl 特征标公式
+    statement: The character of a finite-dimensional irreducible highest-weight module is the quotient of two alternating Weyl-group sums.
+    concepts: [weyl-character, formal-character, weyl-group]
+    gtm009: {chapter: 6, section: 24}
+  - id: chevalley-basis-existence
+    name_en: Existence of a Chevalley basis
+    name_zh: Chevalley 基存在定理
+    statement: A complex semisimple Lie algebra admits a root-adapted basis whose structure constants are integers.
+    concepts: [chevalley-basis, integral-form, root-system]
+    gtm009: {chapter: 7, section: 25}

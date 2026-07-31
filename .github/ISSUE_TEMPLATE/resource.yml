@@ -1,0 +1,40 @@
+name: Suggest a Lie theory resource
+description: Propose a textbook, lecture note, source archive, or computational resource
+title: "[Resource] "
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Title and author
+    validations:
+      required: true
+  - type: input
+    id: canonical_url
+    attributes:
+      label: Canonical URL
+      description: Prefer the publisher, author, arXiv, or official repository.
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License or reuse statement
+      description: Link to the exact license. Write "not declared" if none is available.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and level
+      description: Explain the covered Lie-theory topics and intended audience.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I distinguished free-to-read access from redistribution permission.
+          required: true
+        - label: I am not attaching an unauthorized scan or full-book transcription.
+          required: true

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lie-resource"
+version = "0.1.0"
+description = "Curated Lie theory resources and machine-readable study data"
+readme = "README.en.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "PyYAML>=6.0",
+]
+
+[project.urls]
+Repository = "https://github.com/OmniCAS/Lie-Resource"
+Issues = "https://github.com/OmniCAS/Lie-Resource/issues"
+
+[project.optional-dependencies]
+docs = [
+  "mkdocs>=1.6,<2",
+  "mkdocs-material>=9.5,<10",
+]
+dev = [
+  "ruff>=0.15,<1",
+]
+
+[tool.setuptools]
+py-modules = []
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]

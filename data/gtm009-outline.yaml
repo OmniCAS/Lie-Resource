@@ -1,0 +1,61 @@
+schema_version: 1
+book_id: humphreys-gtm009
+title: Introduction to Lie Algebras and Representation Theory
+series: Graduate Texts in Mathematics
+volume: 9
+chapters:
+  - number: 1
+    title: Basic Concepts
+    pages: [1, 14]
+    sections:
+      - {number: 1, title: Definitions and first examples}
+      - {number: 2, title: Ideals and homomorphisms}
+      - {number: 3, title: Solvable and nilpotent Lie algebras}
+  - number: 2
+    title: Semisimple Lie Algebras
+    pages: [15, 41]
+    sections:
+      - {number: 4, title: Theorems of Lie and Cartan}
+      - {number: 5, title: Killing form}
+      - {number: 6, title: Complete reducibility of representations}
+      - {number: 7, title: "Representations of sl(2,F)"}
+      - {number: 8, title: Root space decomposition}
+  - number: 3
+    title: Root Systems
+    pages: [42, 72]
+    sections:
+      - {number: 9, title: Axiomatics}
+      - {number: 10, title: Simple roots and Weyl group}
+      - {number: 11, title: Classification}
+      - {number: 12, title: Construction of root systems and automorphisms}
+      - {number: 13, title: Abstract theory of weights}
+  - number: 4
+    title: Isomorphism and Conjugacy Theorems
+    pages: [73, 88]
+    sections:
+      - {number: 14, title: Isomorphism theorem}
+      - {number: 15, title: Cartan subalgebras}
+      - {number: 16, title: Conjugacy theorems}
+  - number: 5
+    title: Existence Theorem
+    pages: [89, 106]
+    sections:
+      - {number: 17, title: Universal enveloping algebras}
+      - {number: 18, title: Generators and relations}
+      - {number: 19, title: The simple algebras}
+  - number: 6
+    title: Representation Theory
+    pages: [107, 144]
+    sections:
+      - {number: 20, title: Weights and maximal vectors}
+      - {number: 21, title: Finite dimensional modules}
+      - {number: 22, title: Multiplicity formula}
+      - {number: 23, title: Characters}
+      - {number: 24, title: Formulas of Weyl, Kostant, and Steinberg}
+  - number: 7
+    title: Chevalley Algebras and Groups
+    pages: [145, 164]
+    sections:
+      - {number: 25, title: Chevalley basis}
+      - {number: 26, title: Kostant theorem}
+      - {number: 27, title: Admissible lattices}

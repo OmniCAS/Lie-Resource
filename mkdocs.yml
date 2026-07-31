@@ -1,0 +1,57 @@
+site_name: Lie Resource
+site_description: Curated Lie theory resources, study maps, and machine-readable data
+repo_url: https://github.com/OmniCAS/Lie-Resource
+repo_name: OmniCAS/Lie-Resource
+edit_uri: edit/main/docs/
+
+nav:
+  - 首页: index.md
+  - GTM 009 导读: gtm009.md
+  - 学习路线: learning-path.md
+  - 理论笔记:
+      - 基础结构: theory/foundations.md
+      - 半单李代数: theory/semisimple.md
+      - 根系与权: theory/roots-and-weights.md
+      - 表示理论: theory/representations.md
+      - Chevalley 理论: theory/chevalley.md
+  - 概念图: concept-map.md
+  - 中英术语表: glossary.md
+  - 资源:
+      - 开放资源: open-resources.md
+      - 章节对齐: source-alignment.md
+  - 数据与处理:
+      - 文档处理: text-processing.md
+      - 数据模式: data-schema.md
+      - 版权与许可: licensing.md
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+  palette:
+    - scheme: default
+      primary: teal
+      accent: amber
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+  - https://unpkg.com/mermaid@11/dist/mermaid.min.js
